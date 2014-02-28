@@ -17,10 +17,10 @@ This instructions assume:
 
 ![User permissions](https://raw.github.com/wiki/Fedrojesa/ProxyPoS/edit.png)
 
-4. Look & enable the field Print via Proxy for enable the receipt printing
+4. Enable the field Print via Proxy for enable the receipt printing
 ![User permissions](https://raw.github.com/wiki/Fedrojesa/ProxyPoS/print.png)
 
-5. Look $ enable the field Cashdrawer Interface for open the cashdrawer when on Point of Sale frontend.
+5. Enable the field Cashdrawer Interface for open the cashdrawer when on Point of Sale frontend.
 ![User permissions](https://raw.github.com/wiki/Fedrojesa/ProxyPoS/cashdrawer.png)
 
 6. Click on Save button.
