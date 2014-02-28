@@ -10,9 +10,11 @@ This instructions assume:
 ![User permissions](https://raw.github.com/wiki/Fedrojesa/ProxyPoS/permissions.png)
 
 2. Navigate to menu Point of Sale >> Configuration >> Point of Sales
+
 ![Configuration Menu](https://raw.github.com/wiki/Fedrojesa/ProxyPoS/config.png)
 
 3. Open the Point of Sale you are going to use with ProxyPoS and click on Edit button
+
 ![User permissions](https://raw.github.com/wiki/Fedrojesa/ProxyPoS/edit.png)
 
 4. Look & enable the field Print via Proxy for enable the receipt printing
