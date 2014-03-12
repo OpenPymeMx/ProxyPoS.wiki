@@ -39,7 +39,7 @@ with following ESCPoS printers:
 * EC 5894 - EC Line
 * EC 5890X - EC Line
 * TMU-220D - Epson
-
+* Bixolon-SRP-350-PLUS-II 
 
 ## Contributing
 
