@@ -19,6 +19,7 @@ All contributions are welcome, just see Contributing section for general guide l
 * [Installation instructions](Installation)
 * [OpenERP Configuration](OpenERP-configuration)
 
+* [Know Issues](Know-Issues)
 
 ## Sales Receipt Customization
 ------------------------------------------------------------------
