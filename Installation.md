@@ -1,3 +1,5 @@
+[Old installation instructions] (Installation-version-1.1.0-and-below)
+
 ### Important Notes
 
 The following steps have been known to work and should be followed from up to bottom.
