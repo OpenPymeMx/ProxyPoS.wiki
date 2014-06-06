@@ -82,6 +82,14 @@ copy the default ProxyPos config files onto your home directory:
     mkdir ~/.proxypos/config -p
     cp config/proxypos.yaml.example ~/.proxypos/config/proxypos.yaml
 
+### Log files
+Standard location for log files is /var/log/proxypos so we are going to need to create
+folder and set permissions to allow write files on it.
+You can also change the location on the proxypos.yaml configuration to place where is
+most convenient for you.
+
+    sudo mkdir /var/log/proxypos
+    sudo chmod a+w /var/log/proxypos
 
 ## 3. Hardware Setup
 
