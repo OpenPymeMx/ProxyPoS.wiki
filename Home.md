@@ -1,4 +1,4 @@
-ProsyPoS is a software to use as a driver for PoS devices to use with OpenERP PoS module.
+ProxyPoS is a software to use as a driver for PoS devices to use with OpenERP PoS module.
 It is on early development status, we are going to continue workgint on it
 as our customer required. 
 
