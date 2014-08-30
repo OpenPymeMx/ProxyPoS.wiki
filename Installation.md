@@ -105,6 +105,12 @@ most convenient for you.
 
     vi ~/.proxypos/config/proxypos.yaml
 
+   # Use host: 0.0.0.0 for listen on all interfaces including external in ~/.proxypos/config/proxypos.yaml
+  
+     host: 0.0.0.0
+     port: 8069
+
+
 3. Create a udev rule to let users belonging to dialout group use the printer. 
 You can create the file /etc/udev/rules.d/99-escpos.rules and add the following:
 
